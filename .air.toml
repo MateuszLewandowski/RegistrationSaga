@@ -1,0 +1,13 @@
+# .air.toml
+root = "."
+tmp_dir = "tmp"
+
+[build]
+cmd = "go build -o ./tmp/registration ./cmd/server/main.go"
+bin = "tmp/registration"
+full_bin = "tmp/registration"
+include_ext = ["go"]
+exclude_dir = ["vendor", "deployments", "tmp"]
+
+[log]
+time = true
